@@ -5,26 +5,284 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Candidate Dashboard - ACHARYA</title>
     <link rel="stylesheet" href="candidate_dashboard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <h1>Candidate Dashboard</h1>
-    <button id="logout">Logout</button>
-    <nav>
-        <a href="candidate_profile.html">Profile Management</a>
-        <a href="candidate_apply.html">Apply Jobs</a>
-        <a href="candidate_mock_tests.html">Mock Tests</a>
-        <a href="candidate_resume.html">Resume Analyzer</a>
-        <a href="candidate_resources.html">Learning Resources</a>
-        <a href="candidate_learning.html">AI-Powered Learning</a>
-        <a href="candidate_chat.html">Chat Room</a>
-        <a href="candidate_coding.html">Virtual Coding Practice</a>
-        <a href="candidate_ai_coding.html">AI Coding Assistant</a>
-        <a href="candidate_interview.html">Interview Simulation</a>
-        <a href="candidate_company_tests.html">Company-Based Tests</a>
-        <a href="candidate_internship.html">Internship Selection</a>
-        <a href="candidate_progress.html">Progress Profile</a>
-        <a href="candidate_mentor.html">AI Career Mentor</a>
-    </nav>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>ACHARYA</span>
+                </div>
+                <button class="sidebar-toggle" id="sidebarToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <div class="nav-section">
+                    <h3>Dashboard</h3>
+                    <a href="#overview" class="nav-item active">
+                        <i class="fas fa-home"></i>
+                        <span>Overview</span>
+                    </a>
+                </div>
+                
+                <div class="nav-section">
+                    <h3>Career</h3>
+                    <a href="candidate_profile.html" class="nav-item">
+                        <i class="fas fa-user"></i>
+                        <span>Profile</span>
+                    </a>
+                    <a href="candidate_apply.html" class="nav-item">
+                        <i class="fas fa-briefcase"></i>
+                        <span>Apply Jobs</span>
+                    </a>
+                    <a href="candidate_resume.html" class="nav-item">
+                        <i class="fas fa-file-alt"></i>
+                        <span>Resume Analyzer</span>
+                    </a>
+                    <a href="candidate_progress.html" class="nav-item">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Progress</span>
+                    </a>
+                </div>
+                
+                <div class="nav-section">
+                    <h3>Learning</h3>
+                    <a href="candidate_learning.html" class="nav-item">
+                        <i class="fas fa-brain"></i>
+                        <span>AI Learning</span>
+                    </a>
+                    <a href="candidate_resources.html" class="nav-item">
+                        <i class="fas fa-book"></i>
+                        <span>Resources</span>
+                    </a>
+                    <a href="candidate_mock_tests.html" class="nav-item">
+                        <i class="fas fa-clipboard-check"></i>
+                        <span>Mock Tests</span>
+                    </a>
+                    <a href="candidate_coding.html" class="nav-item">
+                        <i class="fas fa-code"></i>
+                        <span>Coding Practice</span>
+                    </a>
+                </div>
+                
+                <div class="nav-section">
+                    <h3>Connect</h3>
+                    <a href="candidate_chat.html" class="nav-item">
+                        <i class="fas fa-comments"></i>
+                        <span>Chat Room</span>
+                    </a>
+                    <a href="candidate_mentor.html" class="nav-item">
+                        <i class="fas fa-user-tie"></i>
+                        <span>AI Mentor</span>
+                    </a>
+                    <a href="candidate_interview.html" class="nav-item">
+                        <i class="fas fa-microphone"></i>
+                        <span>Interview Prep</span>
+                    </a>
+                </div>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <button class="logout-btn" id="logoutBtn">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Logout</span>
+                </button>
+            </div>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="main-header">
+                <div class="header-left">
+                    <h1>Welcome back, <span id="username">Candidate</span>!</h1>
+                    <p>Ready to advance your career today?</p>
+                </div>
+                <div class="header-right">
+                    <div class="notification-bell">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge">3</span>
+                    </div>
+                    <div class="user-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                </div>
+            </header>
+            
+            <!-- Dashboard Content -->
+            <div class="dashboard-content">
+                <!-- Stats Cards -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>12</h3>
+                            <p>Applications Sent</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>8</h3>
+                            <p>Profile Views</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>85%</h3>
+                            <p>Skill Score</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>3</h3>
+                            <p>Interviews</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Quick Actions -->
+                <div class="quick-actions">
+                    <h2>Quick Actions</h2>
+                    <div class="actions-grid">
+                        <a href="candidate_apply.html" class="action-card">
+                            <div class="action-icon">
+                                <i class="fas fa-search"></i>
+                            </div>
+                            <h3>Find Jobs</h3>
+                            <p>Discover new opportunities</p>
+                        </a>
+                        
+                        <a href="candidate_resume.html" class="action-card">
+                            <div class="action-icon">
+                                <i class="fas fa-file-alt"></i>
+                            </div>
+                            <h3>Analyze Resume</h3>
+                            <p>Get AI-powered insights</p>
+                        </a>
+                        
+                        <a href="candidate_mock_tests.html" class="action-card">
+                            <div class="action-icon">
+                                <i class="fas fa-clipboard-check"></i>
+                            </div>
+                            <h3>Take Test</h3>
+                            <p>Practice your skills</p>
+                        </a>
+                        
+                        <a href="candidate_learning.html" class="action-card">
+                            <div class="action-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h3>AI Learning</h3>
+                            <p>Personalized courses</p>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Recent Activity -->
+                <div class="recent-activity">
+                    <h2>Recent Activity</h2>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <div class="activity-icon">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <div class="activity-content">
+                                <h4>Applied to Software Engineer at TechCorp</h4>
+                                <p>2 hours ago</p>
+                            </div>
+                        </div>
+                        
+                        <div class="activity-item">
+                            <div class="activity-icon">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <div class="activity-content">
+                                <h4>Completed JavaScript Assessment</h4>
+                                <p>1 day ago</p>
+                            </div>
+                        </div>
+                        
+                        <div class="activity-item">
+                            <div class="activity-icon">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                            <div class="activity-content">
+                                <h4>Profile viewed by DataWorks</h4>
+                                <p>2 days ago</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Skill Progress -->
+                <div class="skill-progress">
+                    <h2>Skill Progress</h2>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>JavaScript</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>React</span>
+                                <span>70%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Python</span>
+                                <span>60%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="width: 60%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>SQL</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    
     <script src="candidate_dashboard.js"></script>
 </body>
 </html>
